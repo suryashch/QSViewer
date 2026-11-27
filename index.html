@@ -1,47 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>suryashch/QSViewer</title>
-        <link rel="icon" type="image/png" href="reports/img/qsviewer.png">
+  <head>
+    <meta charset="utf-8" />
+    <title>suryashch/QSViewer</title>
+    <link rel="icon" type="image/png" href="reports/img/qsviewer.png" />
 
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
 
-        <link rel="stylesheet" href="public/index.css">
-        
-        <script async src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"></script>
-        <script type="importmap">
-            {
-                "imports": {
-                    "three": "https://unpkg.com/three@v0.184.0/build/three.module.js",
-                    "three/addons/": "https://unpkg.com/three@latest/examples/jsm/",
-                    "three-mesh-bvh": "https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.9.10/build/index.module.js"
-                }
-            }
-        </script>
-    </head>
-<body>
-  <div id="heading">
-    <h2 class="text-pane bot-left" style="font-size: small;">
-        " QSViewer "<br>
-        <a href="https://threejs.org" target="_blank" rel="noopener", style="color:#3FDCFB">three.js</a>    |    <a href="https://github.com/gkjohnson/three-mesh-bvh" target="_blank" rel="noopener" style="color:#3FDCFB">three-mesh-bvh</a><br/>
-        78k objects - instanced and LOD controlled. <br>
-        Zoom in to view details. Double click to shift focus. <br>
-        Model credits: <a href="https://github.com/buildingsmart-community" target="_blank" rel="noopener", style="color:#3FDCFB">buildingSMART-community</a>. <br>
+    <link rel="stylesheet" href="public/index.css" />
 
-            <hr> <div class="link-group">
-                <a href="https://medium.com/@suryash.c/a-game-developers-approach-to-bim-9b4c75311ab6" target="_blank" rel="noopener">A Game Developer's Approach to BIM</a> <br>
-                <a href="https://github.com/suryashch/QSViewer" target="_blank" rel="noopener">v0.2.4</a>
-            </div>
+    <script
+      async
+      src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"
+    ></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@latest/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@latest/examples/jsm/",
+          "three-mesh-bvh": "https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.9.10/build/index.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="heading">
+      <h2 class="text-pane bot-left" style="font-size: small">
+        " QSViewer "<br />
+        <a
+          href="https://threejs.org"
+          target="_blank"
+          rel="noopener"
+          ,
+          style="color: #3fdcfb"
+          >three.js</a
+        >
+        |
+        <a
+          href="https://github.com/gkjohnson/three-mesh-bvh"
+          target="_blank"
+          rel="noopener"
+          style="color: #3fdcfb"
+          >three-mesh-bvh</a
+        ><br />
+        78k objects - instanced and LOD controlled. <br />
+        Zoom in to view details. Double click to shift focus. <br />
+        Model credits:
+        <a
+          href="https://github.com/buildingsmart-community"
+          target="_blank"
+          rel="noopener"
+          ,
+          style="color: #3fdcfb"
+          >buildingSMART-community</a
+        >. <br />
 
-    </h2>
-</div>
+        <hr />
+        <div class="link-group">
+          <a
+            href="https://medium.com/@suryash.c/a-game-developers-approach-to-bim-9b4c75311ab6"
+            target="_blank"
+            rel="noopener"
+            >A Game Developer's Approach to BIM</a
+          >
+          <br />
+          <a
+            href="https://github.com/suryashch/QSViewer"
+            target="_blank"
+            rel="noopener"
+            >v0.2.5</a
+          >
+        </div>
+      </h2>
+    </div>
     <!-- <div id="loading-screen">
         <div class="spinner"></div>
         <div id="loading-text">Loading... </div>
     </div> -->
-  <script type="module" src="./scripts/main.js"></script>
-</body>
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
 </html>
